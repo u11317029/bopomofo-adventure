@@ -2,6 +2,13 @@
 
 給小朋友玩的注音符號學習遊戲。跟著小簡看漫畫、闖八關，最後找到寶藏！
 
+## 線上玩
+
+- 原版小簡：https://u11317029.github.io/bopomofo-adventure/
+- 新版小簡：https://u11317029.github.io/bopomofo-adventure/new/
+
+兩個版本玩法相同，只有小簡的造型不同。新版放在 `new` 資料夾。
+
 ## 怎麼玩
 
 用瀏覽器打開 `index.html`（要和 `img` 資料夾放在一起），或直接打開 `小簡的注音大冒險-單檔版.html`，不用安裝，也可以離線玩。
